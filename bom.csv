@@ -1,0 +1,36 @@
+Category,Ref,Name,Description,Qty per board,Qty total (2 boards),Unit price (GBP est),Line total (GBP est),Link
+Part,U1,ESP32-S3-WROOM-1-N8,ESP32-S3 module 8MB flash PCB antenna,1,2,2.90,5.80,https://jlcpcb.com/parts/componentSearch?searchTxt=ESP32-S3-WROOM-1-N8
+Part,U2,TP4056,1A Li-ion charger ESOP-8,1,2,0.08,0.16,https://jlcpcb.com/parts/componentSearch?searchTxt=TP4056
+Part,U3,AP2112K-3.3TRG1,3.3V 600mA LDO SOT-23-5,1,2,0.12,0.24,https://jlcpcb.com/parts/componentSearch?searchTxt=AP2112K-3.3TRG1
+Part,U4,MAX98357AETE+T,I2S class-D amplifier TQFN-16,1,2,1.50,3.00,https://jlcpcb.com/parts/componentSearch?searchTxt=MAX98357AETE
+Part,MK1,ICS-43434,I2S MEMS microphone LGA-6,1,2,1.20,2.40,https://jlcpcb.com/parts/componentSearch?searchTxt=ICS-43434
+Part,J2,HRO TYPE-C-31-M-12,USB-C receptacle 16P,1,2,0.12,0.24,https://jlcpcb.com/parts/componentSearch?searchTxt=TYPE-C-31-M-12
+Part,J1,Molex 53047-0210,PicoBlade 1.25mm 2-pin battery connector,1,2,0.20,0.40,https://jlcpcb.com/parts/componentSearch?searchTxt=53047-0210
+Part,J3,JST B2B-PH-K-S,JST-PH 2.0mm 2-pin speaker connector (THT),1,2,0.04,0.08,https://jlcpcb.com/parts/componentSearch?searchTxt=B2B-PH-K-S
+Part,SW1,MSK-12C02,SPDT slide power switch,1,2,0.04,0.08,https://jlcpcb.com/parts/componentSearch?searchTxt=MSK-12C02
+Part,SW2-SW6,Tactile switch 6x6mm THT,RESET BOOT PTT VOL+ VOL-,5,10,0.03,0.30,https://jlcpcb.com/parts/componentSearch?searchTxt=6x6%20tactile%20switch
+Part,D1,KT-0603R,Red LED 0603 (CHRG),1,2,0.01,0.02,https://jlcpcb.com/parts/componentSearch?searchTxt=KT-0603R
+Part,D2,KT-0603G,Green LED 0603 (STDBY),1,2,0.01,0.02,https://jlcpcb.com/parts/componentSearch?searchTxt=KT-0603G
+Part,D3,LED 0603,Status LED 0603,1,2,0.01,0.02,https://jlcpcb.com/parts/componentSearch?searchTxt=0603%20LED
+Part,R1,0603WAF2201T5E,2.2k 0603 (PROG),1,2,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=0603WAF2201T5E
+Part,R2 R3,0603WAF1001T5E,1k 0603 (charge LEDs),2,4,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=0603WAF1001T5E
+Part,R4 R5,0603WAF5101T5E,5.1k 0603 (USB CC),2,4,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=0603WAF5101T5E
+Part,R6,0603WAF1002T5E,10k 0603 (EN pull-up),1,2,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=0603WAF1002T5E
+Part,R7,0603WAF1003T5E,100k 0603 (mic SD pull-down),1,2,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=0603WAF1003T5E
+Part,R8,0603WAF1004T5E,1M 0603 (amp SD_MODE),1,2,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=0603WAF1004T5E
+Part,R9,0603WAF3300T5E,330R 0603 (status LED),1,2,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=0603WAF3300T5E
+Part,C1 C2 C3 C8,CL10A106KP8NNNC,10uF 10V X5R 0603,4,8,0.01,0.08,https://jlcpcb.com/parts/componentSearch?searchTxt=CL10A106KP8NNNC
+Part,C4,CL21A226MAQNNNE,22uF 25V X5R 0805,1,2,0.02,0.04,https://jlcpcb.com/parts/componentSearch?searchTxt=CL21A226MAQNNNE
+Part,C5 C7 C9,CL05B104KO5NNNC,100nF 16V X7R 0402,3,6,0.002,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=CL05B104KO5NNNC
+Part,C6,CL05A105KA5NQNC,1uF 25V X5R 0402 (EN delay),1,2,0.003,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=CL05A105KA5NQNC
+Subtotal,,Components,,,,,12.97,
+Fabrication,PCB,JLCPCB 2-layer PCB,5 boards up to 100x100mm 1.6mm HASL,1,1,1.60,1.60,https://jlcpcb.com/
+Assembly,PCBA,JLCPCB assembly setup fee,Economic PCBA one side,1,1,6.30,6.30,https://jlcpcb.com/
+Assembly,PCBA,JLCPCB stencil,Assembly stencil,1,1,1.20,1.20,https://jlcpcb.com/
+Assembly,PCBA,JLCPCB extended part fees,About 8 extended part types at ~2.40 each,8,8,2.40,19.20,https://jlcpcb.com/parts
+Shipping,SHIP,JLCPCB shipping to UK,Standard economy shipping,1,1,15.00,15.00,https://jlcpcb.com/
+Subtotal,,JLCPCB order before VAT,,,,,56.27,
+Tax,VAT,UK import VAT,20% on JLCPCB order,1,1,11.25,11.25,
+Off-board,BT1,LiPo 3.7V 1000mAh 102050,1S with PCM protection and 1.25mm JST plug,1,2,7.00,14.00,https://www.amazon.co.uk/s?k=3.7V+1000mAh+102050+lipo+1.25mm
+Off-board,LS1,Speaker 8 ohm 1W 28mm,Mini speaker with JST-PH 2.0 plug,1,2,3.00,6.00,https://www.amazon.co.uk/s?k=8+ohm+1W+28mm+speaker+PH2.0
+Total,,Grand total for 2 handsets,,,,,87.52,
